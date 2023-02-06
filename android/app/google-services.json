@@ -1,0 +1,97 @@
+{
+  "project_info": {
+    "project_number": "1011076626338",
+    "project_id": "fete-tv-510fd",
+    "storage_bucket": "fete-tv-510fd.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1011076626338:android:b72fa650278ba9983424fb",
+        "android_client_info": {
+          "package_name": "com.example.fete_admin"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1011076626338-5eqjv9aaseq580g45n68an5769orbr8q.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCmHvpzwqdS4d17RYq6WjmxfRgExqU9Gq0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1011076626338-5eqjv9aaseq580g45n68an5769orbr8q.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1011076626338:android:ab835c730c36fc0f3424fb",
+        "android_client_info": {
+          "package_name": "com.example.fete_artist"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1011076626338-5eqjv9aaseq580g45n68an5769orbr8q.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCmHvpzwqdS4d17RYq6WjmxfRgExqU9Gq0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1011076626338-5eqjv9aaseq580g45n68an5769orbr8q.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1011076626338:android:0d38b1d26e289c273424fb",
+        "android_client_info": {
+          "package_name": "com.example.fete_tv"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1011076626338-5eqjv9aaseq580g45n68an5769orbr8q.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCmHvpzwqdS4d17RYq6WjmxfRgExqU9Gq0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1011076626338-5eqjv9aaseq580g45n68an5769orbr8q.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
