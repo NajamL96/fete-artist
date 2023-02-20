@@ -22,21 +22,21 @@ class _DecideScreenState extends State<DecideScreen> {
           stream: FirebaseAuth.instance.authStateChanges(),
           builder: (context, snapshot) {
             if (snapshot.connectionState == ConnectionState.waiting) {
-              return Center(
+              return const Center(
                   child: CircularProgressIndicator(
                 color: Colors.black,
               ));
             } else if (snapshot.hasError) {
-              return Center(
+              return const Center(
                 child: Text(
                   "Something went wrong!",
                   style: TextStyle(color: Colors.white),
                 ),
               );
             } else if (snapshot.hasData) {
-              return BottomNav();
+              return const BottomNav();
             } else {
-              return Welcome();
+              return const Welcome();
             }
           }),
     );
